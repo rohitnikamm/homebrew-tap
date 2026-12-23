@@ -1,8 +1,8 @@
 class Leet < Formula
   desc "LeetCode in your terminal, over SSH"
   homepage "https://github.com/rohitnikamm/leet-ssh"
-  url "https://github.com/rohitnikamm/leet-ssh/archive/refs/tags/v0.4.7.tar.gz"
-  sha256 "6794771af3c64588be24bd91e4e851dfc4060778ad7a417d8b682099d6ccfa13"
+  url "https://github.com/rohitnikamm/leet-ssh/archive/refs/tags/v0.4.8.tar.gz"
+  sha256 "3c0f2fcafe12e80f5485226aea5a73db8e7d02740691f594a371783f499a43e2"
   head "https://github.com/rohitnikamm/leet-ssh.git", branch: "main"
 
   depends_on "go" => :build
