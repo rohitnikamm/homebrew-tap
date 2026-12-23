@@ -3,10 +3,12 @@ class Leet < Formula
   homepage "https://github.com/rohitnikamm/leet-ssh"
   url "https://github.com/rohitnikamm/leet-ssh/archive/refs/tags/v0.4.13.tar.gz"
   sha256 "226b455dc556cb87d90720f674e39ec2d24f7e1a4c230796b68dc6a45145b1a0"
+  revision 1
   head "https://github.com/rohitnikamm/leet-ssh.git", branch: "main"
 
   depends_on "go" => :build
   depends_on :macos
+  depends_on "python@3.15" # the visualizer (v) traces Python solutions
 
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w"), "./cmd/leet"
